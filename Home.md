@@ -5,7 +5,7 @@ Thanks
 
 
 **Step 1:** setup a virtual box on your windows machine and then add a Ubuntu environment in that. If you don't know how to do this please fallow this instruction they have done a really good job in explaining it. 
-`[ http://www.wikihow.com/Install-Ubuntu-on-VirtualBox]( http://www.wikihow.com/Install-Ubuntu-on-VirtualBox)`
+[ http://www.wikihow.com/Install-Ubuntu-on-VirtualBox]( http://www.wikihow.com/Install-Ubuntu-on-VirtualBox)
 
 **Step 2** Once you are done with you installation; you will have Ubuntu Linux environment on you machine. Ubuntu comes with python 2.x.x installed and it's won package management "apt-get"so you don't have to install homebrew. 
 **Step 3:** Now to install pip you will type "$ sudo apt-get install pip" in your terminal window and this will install pip for you. 
