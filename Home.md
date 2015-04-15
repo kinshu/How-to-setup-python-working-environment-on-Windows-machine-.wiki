@@ -8,13 +8,16 @@ Thanks
 [ http://www.wikihow.com/Install-Ubuntu-on-VirtualBox]( http://www.wikihow.com/Install-Ubuntu-on-VirtualBox)
 
 **Step 2** Once you are done with you installation; you will have Ubuntu Linux environment on you machine. Ubuntu comes with python 2.x.x installed and it's won package management "apt-get"so you don't have to install homebrew. 
-**Step 3:** Now to install pip you will type "$ sudo apt-get install pip" in your terminal window and this will install pip for you. 
+**Step 3:** Now to install pip you will type 
+> "$ sudo apt-get install pip" in your terminal window and this will install pip for you. 
+
 **Step 4:** To install virtualenv and virtualenvwrapper you will type following commands in your terminal. 
 > "$ sudo pip install virtualenv " this will install virtualenv
-"$ sudo pip install virtualenvwrapper" this will install virtualenvwrapper on you machine, 
+> "$ sudo pip install virtualenvwrapper" this will install virtualenvwrapper on you machine, 
 
 When installation is done, input configuration for virtualenvwrapper.
 type the following command 
+
 > $ nano ~/.bashrc
 
 go to the end of the file and add the following line of script 
